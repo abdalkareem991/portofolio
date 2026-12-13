@@ -2,6 +2,8 @@
 
 Personal portfolio for Abdalkareem Yousef Alarjan. The site is static HTML, CSS, and JavaScript; it does not need a database or build step.
 
+Project cards reveal a short description on hover and open the shared `project.html` detail page. Each project's bilingual long-form content lives with its entry in `assets/projects.js`.
+
 ## Add a project
 
 Open `assets/projects.js` and add an object to `window.portfolioProjects`. Available categories are `mobile`, `web`, and `automation`.
