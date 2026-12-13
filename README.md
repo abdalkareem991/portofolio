@@ -1,38 +1,28 @@
-# Portfolio
+# Abdalkareem's Portfolio
 
-Personal portfolio for Abdalkareem Yousef Alarjan. The site is static HTML, CSS, and JavaScript; it does not need a database or build step.
+Bilingual portfolio built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion. English is the default language; visitors can switch to Arabic and choose light or dark mode. Project cards show a short description on hover and open a detailed project view when selected.
 
-Project cards reveal a short description on hover and open the shared `project.html` detail page. Each project's bilingual long-form content lives with its entry in `assets/projects.js`.
+## Folder layout
 
-## Add a project
+- `src/` — application, reusable UI, styles, and project content.
+- `public/assets/` — images, CV, favicon, and social preview copied into the production site.
+- `scripts/` — helper scripts for preparing site assets.
+- `legacy/static-site/` — the previous HTML version kept as a reference; it is not used by the current site.
+- `dist/` — generated production output (created by the build and excluded from Git).
 
-Open `assets/projects.js` and add an object to `window.portfolioProjects`. Available categories are `mobile`, `web`, and `automation`.
+## Run locally
 
-```js
-{
-  id: "my-project",
-  category: "web",
-  title: "Project name",
-  titleAr: "اسم المشروع",
-  description: "Short description in English.",
-  descriptionAr: "وصف مختصر بالعربية.",
-  status: "Personal project",
-  statusAr: "مشروع شخصي",
-  technologies: ["JavaScript", "HTML", "CSS"],
-  demo: "https://example.com",
-  repo: "https://github.com/username/project",
-  media: "assets/my-project.png",
-  cover: ""
-}
+```bash
+npm install
+npm run dev
 ```
 
-- Set `demo`, `repo`, and `media` to an empty string when you do not have a public link or image.
-- Put image files in `assets/` and use a relative path such as `assets/my-project.png`. The `media` field can also point to an `.mp4` or `.webm` video.
-- Keep the Arabic and English title and description so the project card follows the language toggle.
-- Built-in illustrative covers are `finance`, `shop`, `rag`, `study`, `sheets`, and `news`. Add a real screenshot in `media` to replace a cover.
+Create a production build with `npm run build`. Vite writes the deployable site to `dist/`.
 
-## Publish the site
+## Add or edit a project
 
-Upload `index.html` and the complete `assets/` folder to any static website host. Keep the directory structure intact so the styles, scripts, and project media load correctly.
+Edit `src/data/projects.ts`. Each entry includes English and Arabic titles, summaries, detailed sections, category (`mobile`, `web`, or `automation`), technologies, and optional links and image. Put public images under `public/assets/` and refer to them with a path such as `/assets/my-project.png`.
 
-The language and theme preferences are saved in the visitor's browser. Project cards and filters run in the browser; there is no admin dashboard or server-side project storage.
+## Contact and profile assets
+
+The portfolio content and contact links are in `src/App.tsx`. The CV, favicon, social preview image, and project screenshots are under `public/assets/`. To regenerate the social preview, run `python scripts/create_og_preview.py` (requires Pillow). If the site is published at a public domain, set the Open Graph image in `index.html` to its full public URL so social platforms can fetch it.
