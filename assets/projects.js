@@ -63,7 +63,7 @@ window.portfolioProjects = [
     technologies: ["n8n", "Telegram", "Google Gemini", "RAG", "Vector Store"],
     demo: "",
     repo: "",
-    media: "assets/photo/Ai RAG.png",
+    media: "assets/images/telegram-rag-assistant.png",
     cover: "rag",
     detailsAr: [
       { heading: "الهدف", text: "إتاحة سؤال ملفات PDF واسترجاع مقاطع ذات صلة قبل توليد الإجابة، عبر محادثة Telegram." },
@@ -88,7 +88,7 @@ window.portfolioProjects = [
     technologies: ["n8n", "Telegram", "Google Gemini", "AI Agents", "Vector Store"],
     demo: "",
     repo: "",
-    media: "assets/photo/RAG multi Ai agant.png",
+    media: "assets/images/multi-agent-study-planner.png",
     cover: "study",
     detailsAr: [
       { heading: "الهدف", text: "مساعد دراسي على Telegram يساعد في تخطيط الدراسة وتقديم المراجعة والاختبارات من خلال وكلاء متخصصين." },
@@ -113,7 +113,7 @@ window.portfolioProjects = [
     technologies: ["n8n", "Google Sheets", "Gmail", "Telegram", "Switch rules"],
     demo: "",
     repo: "",
-    media: "assets/photo/telegram test.png",
+    media: "assets/images/google-sheets-router.png",
     cover: "sheets",
     detailsAr: [
       { heading: "الهدف", text: "أتمتة متابعة الصفوف الجديدة في جدول Google Sheets وتوجيه كل إدخال إلى مسار الإشعار المناسب." },
@@ -138,7 +138,7 @@ window.portfolioProjects = [
     technologies: ["n8n", "RSS", "Google Gemini", "Telegram", "Structured Output"],
     demo: "",
     repo: "",
-    media: "assets/photo/Ai new.png",
+    media: "assets/images/ai-news-digest.png",
     cover: "news",
     detailsAr: [
       { heading: "الهدف", text: "جمع الأخبار الجديدة من خلاصات RSS وتحويلها إلى ملخصات منتقاة تصل إلى Telegram." },

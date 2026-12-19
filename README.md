@@ -1,28 +1,24 @@
 # Abdalkareem's Portfolio
 
-Bilingual portfolio built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion. English is the default language; visitors can switch to Arabic and choose light or dark mode. Project cards show a short description on hover and open a detailed project view when selected.
-
-## Folder layout
-
-- `src/` — application, reusable UI, styles, and project content.
-- `public/assets/` — images, CV, favicon, and social preview copied into the production site.
-- `scripts/` — helper scripts for preparing site assets.
-- `legacy/static-site/` — the previous HTML version kept as a reference; it is not used by the current site.
-- `dist/` — generated production output (created by the build and excluded from Git).
+Static bilingual portfolio built with plain HTML, CSS, and JavaScript. It defaults to English, supports Arabic with right-to-left layout, and includes light and dark themes, project filtering, hover descriptions, project detail pages, CV download, and contact links.
 
 ## Run locally
 
-```bash
-npm install
-npm run dev
-```
+Open `index.html` in a browser, or serve this folder with any static file server. No npm install or build step is required.
 
-Create a production build with `npm run build`. Vite writes the deployable site to `dist/`.
+## Folder layout
 
-## Add or edit a project
+- `index.html` — portfolio home page.
+- `project.html` — project detail page; project data is selected with the `?id=` query parameter.
+- `assets/site.css` — styles and responsive layout.
+- `assets/site.js` — language, theme, filters, and project rendering.
+- `assets/projects.js` — project descriptions, screenshots, technologies, and links.
+- `assets/images/` — project screenshots.
+- `assets/` — CV, favicon, and social preview image.
+- `scripts/create_og_preview.py` — optional social preview generator (requires Pillow).
 
-Edit `src/data/projects.ts`. Each entry includes English and Arabic titles, summaries, detailed sections, category (`mobile`, `web`, or `automation`), technologies, and optional links and image. Put public images under `public/assets/` and refer to them with a path such as `/assets/my-project.png`.
+## Add a project
 
-## Contact and profile assets
+Add an object to `window.portfolioProjects` in `assets/projects.js`. Use `mobile`, `web`, or `automation` as the category, include Arabic and English titles and descriptions, and use paths such as `assets/images/my-project.png` for images. Project details can be added to `detailsAr` and `detailsEn`.
 
-The portfolio content and contact links are in `src/App.tsx`. The CV, favicon, social preview image, and project screenshots are under `public/assets/`. To regenerate the social preview, run `python scripts/create_og_preview.py` (requires Pillow). If the site is published at a public domain, set the Open Graph image in `index.html` to its full public URL so social platforms can fetch it.
+The site can be published by uploading the root HTML files and the complete `assets/` folder to a static host.
