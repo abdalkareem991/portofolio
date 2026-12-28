@@ -285,7 +285,7 @@ function projectCover(project, card = false) {
   }
   if (project.cover === 'finance')
     return `<div class="cover-device"><div class="device-top"><span>9:41</span><span>•••</span></div><div class="device-brand">FinMind</div><div class="device-balance"><small>${language === 'ar' ? 'إجمالي الرصيد' : 'TOTAL BALANCE'}</small><b>JD 2,480</b></div><div class="device-chart"><svg viewBox="0 0 120 40" preserveAspectRatio="none"><path d="M0 31 C13 28 18 33 27 22 S43 18 50 23 S64 8 75 15 S90 6 101 12 S112 3 120 5" fill="none" stroke="#ffcd75" stroke-width="2"/></svg></div><div class="device-list"><i></i><i></i><i></i></div></div>`;
-  return `<div class="cover-device shop-device"><div class="shop-topbar"><span>SHOP</span><span>⌕ &nbsp; ♡ &nbsp; ◉</span></div><div class="shop-products"><span></span><span></span><span></span></div><div class="shop-lines"></div><div class="shop-lines" style="width:42%"></div></div>`;
+  return `<div class="cover-placeholder">PROJECT PREVIEW</div>`;
 }
 
 function renderProjects(filter = 'all') {
@@ -327,11 +327,13 @@ function renderProjects(filter = 'all') {
       ]
         .filter(Boolean)
         .join('');
-      const coverLabel = project.cardImage
+      const coverLabel = language === 'ar' && project.coverLabelAr
+        ? project.coverLabelAr
+        : project.coverLabel || (project.cardImage
         ? copy[language].projectLogo
         : project.media
           ? copy[language].screenCapture
-          : copy[language].coverConcept;
+          : copy[language].coverConcept);
       const detailUrl = `project.html?id=${encodeURIComponent(project.id)}`;
       const coverClass = project.cardImage ? 'has-card-image' : project.media ? 'has-media' : '';
       return `<article class="project-card"><div class="project-cover ${safeText(project.cover || '')} ${coverClass}">${projectCover(project, true)}<a class="cover-overlay" href="${detailUrl}" aria-label="${safeText(copy[language].hoverDetails)}: ${safeText(title)}"><span class="overlay-copy">${safeText(description || '')}</span><strong>${safeText(copy[language].hoverDetails)} <span aria-hidden="true">↗</span></strong></a><span class="cover-label">${safeText(coverLabel)}</span></div><div class="project-content"><div class="project-meta"><span class="project-status">${safeText(status)}</span><span class="project-category">${safeText(categoryNames[project.category] || '')}</span></div><h3><a href="${detailUrl}">${safeText(title)}</a></h3><p>${safeText(description || '')}</p><div class="tech-list">${(project.technologies || []).map((technology) => `<span>${safeText(technology)}</span>`).join('')}</div><div class="project-links"><a class="project-detail-link" href="${detailUrl}">${safeText(copy[language].projectLabel)} <span>↗</span></a>${links}</div></div></article>`;

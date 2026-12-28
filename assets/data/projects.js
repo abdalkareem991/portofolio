@@ -106,39 +106,65 @@ window.portfolioProjects = [
     ],
   },
   {
-    id: 'shop-app',
+    id: 'shortcut-customer-service',
     category: 'mobile',
-    title: 'Shop App',
-    titleAr: 'Shop App',
+    title: 'Quick Replies — Customer Service',
+    titleAr: 'ردودي السريعة — خدمة العملاء',
     description:
-      'A mobile shop application developed during a Flutter internship at Al-Raja International (The Hope Tech).',
+      'A Flutter quick-reply manager for customer support, built primarily for phones with a companion wide-screen interface. Organize reusable replies, find them fast, and copy them into conversations.',
     descriptionAr:
-      'تطبيق متجر للهواتف طُوّر خلال تدريب Flutter لدى Al-Raja International (The Hope Tech).',
-    status: 'Internship project',
-    statusAr: 'مشروع تدريبي',
-    technologies: ['Flutter', 'Dart'],
+      'تطبيق Flutter لإدارة الردود الجاهزة لخدمة العملاء، صُمم أساساً للهاتف مع واجهة مناسبة للشاشات الواسعة. رتّب الردود حسب الفئات، وابحث عنها بسرعة، وانسخها للمحادثات.',
+    status: 'Mobile app · Web layout',
+    statusAr: 'تطبيق هاتف · واجهة للشاشات الواسعة',
+    technologies: ['Flutter', 'Dart', 'SQLite', 'RTL / LTR', 'JSON import / export'],
     demo: '',
-    repo: '',
-    media: '',
-    cover: 'shop',
+    repo: 'https://github.com/abdalkareem991/shortcut-customer-service',
+    media: 'assets/images/quick-replies/project-artwork.png',
+    cardImage: 'assets/images/quick-replies/app-icon.png',
+    coverLabel: 'APP ICON',
+    coverLabelAr: 'أيقونة التطبيق',
+    gallery: [
+      {
+        src: 'assets/images/quick-replies/app-icon.png',
+        alt: 'Quick Replies app icon',
+        altAr: 'أيقونة تطبيق ردودي السريعة',
+      },
+    ],
+    cover: 'quick-replies',
     detailsAr: [
       {
-        heading: 'عن المشروع',
-        text: 'تطبيق متجر للهواتف طُوّر خلال تدريب Flutter لدى Al-Raja International (The Hope Tech).',
+        heading: 'الفكرة',
+        text: 'تطبيق يساعد فرق خدمة العملاء على حفظ الردود المتكررة وتنظيمها لتكون جاهزة عند الحاجة. النسخة الأساسية تجربة هاتف، مع تخطيط يتكيّف مع الشاشات الأعرض.',
       },
       {
-        heading: 'المساهمة',
-        text: 'توضح السيرة الذاتية أن المشروع نُفّذ كتطبيق موبايل ضمن التدريب العملي. لم تتوفر بعد تفاصيل مؤكدة عن خصائص المتجر أو الخدمات الخلفية المستخدمة فيه.',
+        heading: 'إدارة الردود والعثور عليها',
+        text: 'يمكن تنظيم الردود ضمن فئات مثل الترحيب والاستفسارات والشكاوى، والبحث في العنوان أو النص أو الكلمات المفتاحية. تعرض كل بطاقة نص الرد وتصنيفه وإحصاء الاستخدام، مع خيارات النسخ والمفضلة.',
+      },
+      {
+        heading: 'إضافة الردود ونقل البيانات',
+        text: 'تتيح نافذة الإضافة حفظ عنوان الرد ونصه وفئته وكلماته المفتاحية، مع خيار وضعه في المفضلة. يدعم المشروع استيراد الردود وتصديرها بصيغة JSON.',
+      },
+      {
+        heading: 'التقنيات والمنصات',
+        text: 'المشروع مبني بـ Flutter ويدعم Android وiOS. تُحفظ البيانات محلياً باستخدام SQLite، وتدعم الواجهة العربية والإنجليزية مع التبديل بين RTL وLTR.',
       },
     ],
     detailsEn: [
       {
-        heading: 'About the project',
-        text: 'A mobile shop application developed during a Flutter internship at Al-Raja International (The Hope Tech).',
+        heading: 'Overview',
+        text: 'A quick-reply manager that helps customer support teams keep frequently used responses organized and ready to reuse. The phone app is the primary experience, with a layout that adapts to wider screens.',
       },
       {
-        heading: 'Contribution',
-        text: 'The CV identifies this as a mobile app built during the internship. Further verified details about its store features or backend are not available yet.',
+        heading: 'Organize and find replies',
+        text: 'Replies can be grouped into categories such as greetings, inquiries, and complaints. Search covers titles, reply text, and keywords. Each card shows its category and usage count, with copy and favorite actions.',
+      },
+      {
+        heading: 'Create and move reply data',
+        text: 'The add-reply form stores a title, message, category, and optional keywords, and can mark a reply as a favorite. Replies can be imported and exported as JSON.',
+      },
+      {
+        heading: 'Technology and platforms',
+        text: 'Built with Flutter for Android and iOS. SQLite stores data locally. The interface supports Arabic and English, switching between RTL and LTR layouts.',
       },
     ],
   },
@@ -337,6 +363,7 @@ window.portfolioProjects = [
     demo: '',
     repo: 'https://github.com/abdalkareem991/gymproject',
     media: 'assets/images/gym-management/01-dashboard.png',
+    cover: 'gym',
     gallery: [
       {
         src: 'assets/images/gym-management/01-dashboard.png',

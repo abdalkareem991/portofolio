@@ -526,9 +526,6 @@ button {
 .project-cover.finance {
   background: radial-gradient(ellipse at 70% 10%, #574139, #29231f 50%, #171514);
 }
-.project-cover.shop {
-  background: radial-gradient(ellipse at 70% 10%, #343e3a, #242623 52%, #171514);
-}
 .cover-device {
   width: 132px;
   height: 185px;
@@ -540,13 +537,6 @@ button {
   transform: rotate(-5deg);
   box-shadow: 12px 20px 40px #0008;
   position: relative;
-}
-.cover-device.shop-device {
-  height: 164px;
-  width: 188px;
-  border-radius: 8px;
-  transform: rotate(3deg);
-  padding: 12px;
 }
 .device-top {
   display: flex;
@@ -602,34 +592,14 @@ button {
 .device-list i:nth-child(3) {
   width: 76%;
 }
-.shop-topbar {
-  display: flex;
-  justify-content: space-between;
-  font: 700 6px var(--display);
-  color: #5d5148;
-  margin-bottom: 10px;
-}
-.shop-products {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-}
-.shop-products span {
-  height: 44px;
-  background: linear-gradient(140deg, #cbbca8, #78685b);
-  border-radius: 3px;
-}
-.shop-products span:nth-child(2) {
-  background: linear-gradient(140deg, #b7c4bb, #627168);
-}
-.shop-products span:nth-child(3) {
-  background: linear-gradient(140deg, #d1ad9b, #87624f);
-}
-.shop-lines {
-  height: 5px;
-  background: #d5cdc3;
-  margin-top: 9px;
-  width: 70%;
+.cover-placeholder {
+  padding: 28px;
+  border: 1px solid #ffffff30;
+  border-radius: 18px;
+  color: #f5d7df;
+  background: #711c3a44;
+  font: 600 13px var(--display);
+  letter-spacing: 0.12em;
 }
 .cover-label {
   position: absolute;

@@ -609,12 +609,12 @@ body[data-theme='light'] .glass-card {
   box-shadow: 0 25px 55px rgba(0, 0, 0, 0.25);
 }
 .project-cover {
-  height: 170px;
+  height: 240px;
   background: linear-gradient(145deg, #171c25, #101319);
 }
 .projects-section .project-cover.has-media {
-  height: 170px;
-  min-height: 170px;
+  height: 240px;
+  min-height: 240px;
   display: grid;
   place-items: center;
   background: linear-gradient(145deg, #171c25, #101319);
@@ -627,11 +627,15 @@ body[data-theme='light'] .glass-card {
   object-fit: contain;
   background: transparent;
 }
+.projects-section .project-cover.gym.has-media .cover-image {
+  object-fit: cover;
+  object-position: center;
+}
 .project-cover.finance {
   background: radial-gradient(ellipse at 70% 10%, #544a38, #24242a 52%, #101319);
 }
 .project-cover.finance.has-media {
-  height: 170px;
+  height: 240px;
   display: grid;
   place-items: center;
   background: radial-gradient(ellipse at 50% 20%, rgba(21, 75, 58, 0.4), #101319 76%);
@@ -644,7 +648,7 @@ body[data-theme='light'] .glass-card {
   padding: 8px;
 }
 .project-cover.finance.has-card-image {
-  height: 170px;
+  height: 240px;
   display: grid;
   place-items: center;
   background: radial-gradient(ellipse at 50% 50%, rgba(38, 97, 72, 0.24), #101319 75%);
@@ -1004,17 +1008,17 @@ body[data-theme='light'] .glass-card {
     gap: 13px;
   }
   .project-cover {
-    height: 190px;
+    height: 220px;
   }
   .projects-section .project-cover.has-media {
-    height: 190px;
-    min-height: 190px;
+    height: 220px;
+    min-height: 220px;
   }
   .project-cover.finance.has-media {
-    height: 190px;
+    height: 220px;
   }
   .project-cover.finance.has-card-image {
-    height: 190px;
+    height: 220px;
   }
   .intro,
   .projects-section,
@@ -1148,17 +1152,17 @@ body[data-theme='light'] .glass-card {
     gap: 13px;
   }
   .project-cover {
-    height: 205px;
+    height: 230px;
   }
   .projects-section .project-cover.has-media {
-    height: 205px;
-    min-height: 205px;
+    height: 230px;
+    min-height: 230px;
   }
   .project-cover.finance.has-media {
-    height: 205px;
+    height: 230px;
   }
   .project-cover.finance.has-card-image {
-    height: 205px;
+    height: 230px;
   }
   .project-content h3 {
     font-size: 18px;
