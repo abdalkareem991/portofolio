@@ -150,5 +150,52 @@ window.portfolioProjects = [
       { heading: "Workflow", text: "A schedule trigger reads RSS feeds, removes duplicates, and limits the number of items. Gemini processes the stories with a Structured Output Parser, then a condition determines which messages are sent to Telegram." },
       { heading: "Result", text: "An automated flow that reduces duplicate stories and delivers regular, structured updates in a Telegram channel." }
     ]
+  },
+  {
+    id: "gym-management",
+    category: "web",
+    title: "Gym Management",
+    titleAr: "Gym Management · نظام إدارة النادي الرياضي",
+    description: "A web platform for managing gym operations, including members, memberships, reception, trainer workspaces, check-ins, and payments.",
+    descriptionAr: "منصة ويب لإدارة عمليات النادي الرياضي، تشمل الأعضاء والاشتراكات والاستقبال ومساحات عمل المدربين وتسجيل الحضور والمدفوعات.",
+    status: "Web application",
+    statusAr: "تطبيق ويب",
+    technologies: ["Web", "Dashboard", "Membership management", "Payments", "Responsive UI"],
+    demo: "",
+    repo: "",
+    media: "assets/images/gym-management/01-dashboard.png",
+    gallery: [
+      { src: "assets/images/gym-management/01-dashboard.png", alt: "Gym management dashboard" },
+      { src: "assets/images/gym-management/02-users.png", alt: "Member and user management" },
+      { src: "assets/images/gym-management/03-memberships.png", alt: "Accounts and memberships" },
+      { src: "assets/images/gym-management/04-account-creation.png", alt: "Account creation settings" },
+      { src: "assets/images/gym-management/05-system-settings.png", alt: "System settings" },
+      { src: "assets/images/gym-management/06-login.png", alt: "Gym platform sign-in" },
+      { src: "assets/images/gym-management/07-signup.png", alt: "Gym account registration" },
+      { src: "assets/images/gym-management/08-public-home.png", alt: "Gym public landing page" },
+      { src: "assets/images/gym-management/09-reception.png", alt: "Reception dashboard" },
+      { src: "assets/images/gym-management/10-check-in.png", alt: "Member check-in workflow" },
+      { src: "assets/images/gym-management/11-payment-integration.png", alt: "Payment integration settings" },
+      { src: "assets/images/gym-management/12-trainer-workspace.png", alt: "Trainer workspace" },
+      { src: "assets/images/gym-management/13-program-creation.png", alt: "Program creation form" },
+      { src: "assets/images/gym-management/14-member-details.png", alt: "Member details and activity" },
+      { src: "assets/images/gym-management/15-membership-plans.png", alt: "Membership plans and pricing" },
+      { src: "assets/images/gym-management/16-payment-modal.png", alt: "Payment dialog" },
+      { src: "assets/images/gym-management/17-payment-receipt.png", alt: "Payment receipt" },
+      { src: "assets/images/gym-management/18-account-modal.png", alt: "Account management dialog" },
+      { src: "assets/images/gym-management/19-member-dashboard.png", alt: "Member dashboard" }
+    ],
+    detailsAr: [
+      { heading: "الفكرة", text: "نظام ويب يجمع المهام اليومية للنادي الرياضي في واجهة واحدة، مع شاشات منفصلة للإدارة والاستقبال والمدربين والأعضاء." },
+      { heading: "إدارة النادي", text: "تُظهر الصور لوحات للمستخدمين والاشتراكات والخطط، وإعداد الحسابات وإعدادات النظام، إلى جانب متابعة حالة الأعضاء." },
+      { heading: "الاستقبال والتدريب", text: "يتضمن النظام مساحة للاستقبال وتسجيل حضور الأعضاء، ومساحة للمدرب لإدارة البرامج ومتابعة تفاصيل الأعضاء." },
+      { heading: "المدفوعات وتجربة الاستخدام", text: "تتضمن الواجهات إعدادات الدفع ونوافذ معالجة العمليات وإيصالاتها، بالإضافة إلى صفحات الدخول والتسجيل والواجهة العامة للنادي." }
+    ],
+    detailsEn: [
+      { heading: "The idea", text: "A web system that brings everyday gym operations into one interface, with dedicated views for administration, reception, trainers, and members." },
+      { heading: "Gym operations", text: "The screenshots show user and membership management, plan setup, account controls, system settings, and member status tracking." },
+      { heading: "Reception and training", text: "The system includes a reception area with member check-ins and a trainer workspace for programs and member details." },
+      { heading: "Payments and experience", text: "Payment settings, transaction dialogs, and receipts appear alongside sign-in, registration, and the public gym landing page." }
+    ]
   }
 ];

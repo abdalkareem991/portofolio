@@ -19,6 +19,6 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 ## Add a project
 
-Add an object to `window.portfolioProjects` in `assets/projects.js`. Use `mobile`, `web`, or `automation` as the category, include Arabic and English titles and descriptions, and use paths such as `assets/images/my-project.png` for images. Project details can be added to `detailsAr` and `detailsEn`.
+Add an object to `window.portfolioProjects` in `assets/projects.js`. Use `mobile`, `web`, or `automation` as the category, include Arabic and English titles and descriptions, and use paths such as `assets/images/my-project.png` for images. Project details can be added to `detailsAr` and `detailsEn`. Add an optional `gallery` array of `{ src, alt }` items to show a screenshot gallery on the project's detail page.
 
 The site can be published by uploading the root HTML files and the complete `assets/` folder to a static host.
