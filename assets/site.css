@@ -220,17 +220,17 @@ body[data-theme="light"] .glass-card {border-color:var(--line); background:linea
 .project-filters {gap:9px; margin:24px 0}
 .filter-button {padding:10px 16px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--text); font-size:12px; backdrop-filter:blur(12px)}
 .filter-button:hover,.filter-button.active {border-color:rgba(255,205,117,.45); color:#111318; background:var(--gold)}
-.project-grid {gap:18px}
+.project-grid {grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px}
 .project-card {overflow:hidden; border:1px solid var(--line); border-radius:22px; background:linear-gradient(150deg,rgba(255,255,255,.07),rgba(255,255,255,.025)); box-shadow:0 15px 40px rgba(0,0,0,.16); backdrop-filter:blur(18px); transition:transform .28s,border-color .28s,box-shadow .28s}
 .project-card:hover {transform:translateY(-6px); border-color:rgba(255,205,117,.35); box-shadow:0 25px 55px rgba(0,0,0,.25)}
-.project-cover {background:linear-gradient(145deg,#171c25,#101319)}
+.project-cover {height:170px; background:linear-gradient(145deg,#171c25,#101319)}
 .project-cover.finance {background:radial-gradient(ellipse at 70% 10%,#544a38,#24242a 52%,#101319)}
 .cover-overlay {background:rgba(8,10,14,.84); backdrop-filter:blur(12px)}
 .cover-overlay strong,.project-status,.project-links .project-detail-link {color:var(--gold)}
-.project-content {padding:17px}
+.project-content {padding:13px}
 .project-meta {font-size:10px}
-.project-content h3 {font-size:18px; line-height:1.35}
-.project-content>p {font-size:13px; line-height:1.75; color:var(--text)}
+.project-content h3 {font-size:15px; line-height:1.4}
+.project-content>p {font-size:12px; line-height:1.65; color:var(--text)}
 .tech-list span {border-color:var(--line); border-radius:999px; background:rgba(255,255,255,.05); color:var(--text); font-size:10px}
 .flow-brand-mark {border-color:var(--gold); color:var(--gold)}
 .flow-arrow {color:var(--gold)}
@@ -291,6 +291,8 @@ body[data-theme="light"] .glass-card {border-color:var(--line); background:linea
   .hero-layout {grid-template-columns:1fr; gap:38px; max-width:690px}
   .hero-side {max-width:590px; width:100%; margin-inline:auto}
   .hero h1 {max-width:650px; font-size:clamp(48px,9vw,76px)}
+  .project-grid {grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px}
+  .project-cover {height:190px}
   .intro,.projects-section,.skills-section,.experience-section {padding:64px 7%}
   .skills-section {grid-template-columns:1fr; gap:26px}
   .project-detail-body {padding-inline:7%}
@@ -327,6 +329,7 @@ body[data-theme="light"] .glass-card {border-color:var(--line); background:linea
   .project-filters {gap:7px}
   .filter-button {padding:9px 12px; font-size:12px}
   .project-grid {grid-template-columns:1fr; gap:13px}
+  .project-cover {height:205px}
   .project-content h3 {font-size:18px}
   .skill-groups {grid-template-columns:1fr; gap:10px}
   .timeline article {grid-template-columns:1fr; gap:8px; padding:18px 14px}
