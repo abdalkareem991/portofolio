@@ -6,26 +6,41 @@ window.portfolioProjects = [
     category: "mobile",
     title: "FinancialMind (FinMind)",
     titleAr: "FinancialMind (FinMind)",
-    description: "A cross-platform personal finance app with transaction handling, SMS notification parsing, and a structured Clean Architecture foundation.",
-    descriptionAr: "تطبيق مالي متعدد المنصات لإدارة المعاملات المالية وقراءة إشعارات الرسائل المصرفية، مبني ببنية Clean Architecture.",
+    description: "A Flutter personal finance app that reads bank SMS notifications, extracts transaction details, and records them automatically, with accounts, debts, analytics, and an AI chat assistant.",
+    descriptionAr: "تطبيق لإدارة المال بـFlutter يقرأ رسائل البنوك النصية، يحلل تفاصيل المعاملة ويسجلها تلقائياً، مع الحسابات والديون والتحليلات ومحادثة ذكاء اصطناعي.",
     status: "Graduation project",
     statusAr: "مشروع تخرج",
-    technologies: ["Flutter", "Dart", "Supabase", "Gemini", "Clean Architecture"],
+    technologies: ["Flutter", "Dart", "PostgreSQL", "Regex101", "AI Chat", "Clean Architecture"],
     demo: "",
     repo: "https://github.com/abdalkareem991/final_project",
-    media: "",
+    media: "assets/images/financialmind/02-all-transactions.png",
+    gallery: [
+      { src: "assets/images/financialmind/01-accounts.png", alt: "FinancialMind accounts and balances" },
+      { src: "assets/images/financialmind/02-all-transactions.png", alt: "Automatically recorded transactions" },
+      { src: "assets/images/financialmind/03-analytics-expenses.jpg", alt: "Expense analytics and reports" },
+      { src: "assets/images/financialmind/04-debt-tracking.jpg", alt: "Debt tracking" },
+      { src: "assets/images/financialmind/05-transaction-details.jpg", alt: "Transaction details and classification" },
+      { src: "assets/images/financialmind/06-ai-assistant.jpg", alt: "Financial AI chat assistant" },
+      { src: "assets/images/financialmind/07-home-light-mode.jpg", alt: "FinancialMind home screen in light mode" },
+      { src: "assets/images/financialmind/08-financialmind-logo.png", alt: "FinancialMind logo" },
+      { src: "assets/images/financialmind/09-sms-notification.png", alt: "Bank SMS notification and detected transaction" },
+      { src: "assets/images/financialmind/10-app-settings.png", alt: "Application settings" },
+      { src: "assets/images/financialmind/11-tasks-agenda.png", alt: "Tasks and agenda" }
+    ],
     cover: "finance",
     detailsAr: [
-      { heading: "الفكرة", text: "تطبيق لإدارة المال الشخصي يجمع الحسابات البنكية والمحافظ والنقد في لوحة واحدة، مع متابعة المعاملات والديون والمهام والتحليلات المالية." },
-      { heading: "المعاملات الذكية", text: "يتعرف التطبيق على إشعارات SMS البنكية والمحافظ الإلكترونية لاستخراج بيانات المعاملة. يستخدم بصمة للرسالة لتجنب معالجتها مرتين، ويدعم تصنيف الدخل والمصروف والتحويل بين الحسابات." },
-      { heading: "التنفيذ التقني", text: "بُني باستخدام Flutter وDart، مع Supabase للمصادقة وتخزين البيانات والمزامنة. نُظمت الشيفرة باستخدام Clean Architecture، وتضمّن المشروع مساعداً مالياً يعتمد على الذكاء الاصطناعي." },
-      { heading: "المنصة", text: "بعض الوظائف مثل قراءة الرسائل والإشعارات المحلية مخصصة لأندرويد، لذلك تعرض هذه الصفحة المشروع ومخططاته ولا تشغّل التطبيق مباشرة في المتصفح." }
+      { heading: "الفكرة الأساسية", text: "FinancialMind تطبيق موبايل لإدارة المال الشخصي. فكرته الأساسية تقليل إدخال المعاملات يدوياً عبر قراءة الرسائل النصية الواردة من البنوك وتحويل تفاصيلها إلى سجلات مالية داخل التطبيق." },
+      { heading: "قراءة الرسائل وتحليلها تلقائياً", text: "يحلل التطبيق نص الرسالة لاستخراج معلومات المعاملة مثل المبلغ ونوع العملية والبيانات المتاحة، ثم يسجلها تلقائياً لتظهر ضمن قائمة المعاملات. استُخدم Regex101 لتجربة أنماط المطابقة والتحقق منها أثناء بناء التحليل النصي." },
+      { heading: "إدارة المال", text: "تُظهر الصور شاشات للحسابات والأرصدة والمعاملات وتفاصيلها، إضافة إلى تتبع الديون وتقارير تحليل المصروفات. كما يتضمن التطبيق قائمة مهام وأجندة للتذكيرات والتنظيم." },
+      { heading: "مساعد المحادثة", text: "تتضمن الواجهات مساعد محادثة بالذكاء الاصطناعي لدعم المستخدم في الاستفسارات المتعلقة بإدارة المال، إلى جانب إعدادات التطبيق وخيارات العرض الفاتح والداكن." },
+      { heading: "التقنيات والمنصة", text: "بُني التطبيق باستخدام Flutter وDart، مع PostgreSQL للبيانات. قراءة الرسائل النصية وظيفة مرتبطة بمنصة الهاتف وأذوناتها؛ صفحة البورتفوليو تعرض صور المشروع ولا تشغّل التطبيق داخل المتصفح." }
     ],
     detailsEn: [
-      { heading: "The idea", text: "A personal finance app that brings bank accounts, wallets, and cash into one dashboard, with transaction tracking, debts, reminders, and financial analytics." },
-      { heading: "Smarter transactions", text: "The app reads supported bank and e-wallet SMS notifications to extract transaction details. Message hashes help prevent duplicate processing, with support for income, expenses, and transfers between accounts." },
-      { heading: "Technical implementation", text: "Built with Flutter and Dart, using Supabase for authentication, data storage, and sync. The codebase applies Clean Architecture and includes an AI-powered financial assistant." },
-      { heading: "Platform", text: "Some features, including SMS reading and local notifications, are Android-specific. This page presents the project and its materials; it does not run the app in the browser." }
+      { heading: "The core idea", text: "FinancialMind is a mobile personal finance app. Its main goal is to reduce manual transaction entry by reading incoming bank text messages and turning their details into financial records in the app." },
+      { heading: "Automatic SMS transaction parsing", text: "The app analyzes message text to extract available transaction details, such as amount and transaction type, then records the result automatically in the transaction list. Regex101 was used to experiment with and validate matching patterns during parser development." },
+      { heading: "Personal finance tools", text: "The screenshots show accounts and balances, transaction history and details, debt tracking, and expense analytics. The app also includes a task list and agenda for reminders and organization." },
+      { heading: "AI chat assistant", text: "The interface includes an AI chat assistant for questions related to personal finance, alongside app settings and light and dark appearance options." },
+      { heading: "Technology and platform", text: "Built with Flutter and Dart, with PostgreSQL for data. SMS reading depends on mobile platform permissions; this portfolio page presents project screenshots and does not run the app in a browser." }
     ]
   },
   {
