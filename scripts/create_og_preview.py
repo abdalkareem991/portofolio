@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "assets" / "og-preview.png"
+OUTPUT = ROOT / "assets" / "brand" / "og-preview.png"
 WIDTH, HEIGHT = 1200, 630
 
 
